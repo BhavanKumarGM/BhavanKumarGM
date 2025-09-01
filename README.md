@@ -4,7 +4,7 @@
 Email Me 👉 ✉️ **gmbhavankumar@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently studying at:** JSS Academy Of Technical Education,Bengaluru
-- 🌱 ** I’m currently Pursuing the Course:** Computer Science(Artificial Intelligence Machine Learning) 
+- 🌱 **I’m currently Pursuing the Course:** Computer Science(Artificial Intelligence Machine Learning) 
 - 📫 **How to reach me:** gmbhavankumar@gmail.com
 - 😄 **Pronouns:** Bhavan Kumar G M
 - ⚡ **Fun fact:** I Love to Code and PLay Chess and some Outdoor Games and Watch Anime 
